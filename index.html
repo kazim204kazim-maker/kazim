@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقديم على سيرفر المتابعين</title>
+    <style>
+        /* إعدادات عامة */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #eeeeee; /* لون نص فاتح للتباين */
+            background-color: #000000; /* خلفية سوداء بالكامل */
+            overflow-x: hidden;
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* البطاقة الاحترافية (مع الحفاظ على تأثير الزجاج على خلفية سوداء) */
+        .card {
+            background: rgba(255, 255, 255, 0.03); /* شفافية منخفضة جداً */
+            backdrop-filter: blur(15px); /* تعتيم أقوى */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 50px 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(255, 255, 255, 0.05); /* ظل فاتح جداً للتمييز */
+            max-width: 480px;
+            width: 90%;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #ff3e3e; /* لون أحمر بارز */
+            text-shadow: 0 0 10px rgba(255, 62, 62, 0.5); /* تأثير وهج */
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        /* أزرار الروابط */
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: white;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-sizing: border-box;
+        }
+
+        .btn-telegram {
+            background: linear-gradient(45deg, #0088cc, #00aaff);
+        }
+
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(255, 62, 62, 0.3);
+        }
+
+        /* تأثير الحركة */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.85rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>مرحباً بكم</h1>
+            <p>في موقع التقديم على سيرفر المتابعين <br> طريقة التقديم 👇</p>
+
+            <a href="https://t.me/kazim_56" target="_blank" class="btn btn-telegram">
+                تقديم عبر تليجرام
+            </a>
+
+            <a href="https://ig.me/j/AbZRm-I5MrwGbPmZ/" target="_blank" class="btn btn-instagram">
+                تقديم عبر إنستقرام
+            </a>
+
+            <footer>© جميع الحقوق محفوظة</footer>
+        </div>
+    </div>
+
+</body>
+</html>
